@@ -2,7 +2,7 @@
    Existing google.script.run call chains are supported without rewriting the UI. */
 (function () {
   'use strict';
-  const API_URL = 'https://script.google.com/macros/s/AKfycbw3s-QLlQ72C1dNOqghvE_rlRlS3fGh4Q4wl4fvYzhyF7mdGsK_PgJa7Zt6ApH6o1Suog/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbw3s-QLlQ72C1dNOqghvE_rlRlS3fGh4Q4wl4fvYzhyF7mdGsK_PgJa7Zt6ApH6o1Suog/exec';
   const DB_NAME = 'GHSS_Attendance_PWA_V3';
   const DB_VERSION = 1;
   const STORE = 'records';
