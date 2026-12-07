@@ -2158,13 +2158,6 @@
       </header>
       <main>${clone.outerHTML}</main>
       <script>window.onload=function(){setTimeout(function(){window.focus();window.print();},300);};<\/script>
-      <script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', function () {
-    navigator.serviceWorker.register('./service-worker.js').catch(function (e) { console.warn('PWA cache registration failed', e); });
-  });
-}
-</script>
 </body></html>`);
     win.document.close();
   }
@@ -2810,6 +2803,14 @@ function openNextBulkWhatsApp() {
       : "FINISH CURRENT MESSAGE";
 }
 
+</script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./service-worker.js').catch(function (e) { console.warn('PWA cache registration failed', e); });
+  });
+}
 </script>
 </body>
 </html>
